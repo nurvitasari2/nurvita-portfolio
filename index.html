@@ -1,0 +1,1922 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nur Vita Sari | Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        /* =========================
+           DASAR
+        ========================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Poppins", sans-serif;
+            background: #f8fafc;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+
+        /* =========================
+           NAVBAR
+        ========================= */
+
+        header {
+            width: 100%;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.96);
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.06);
+        }
+
+        .navbar {
+            max-width: 1150px;
+            margin: auto;
+            padding: 18px 25px;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: 700;
+            color: #0f172a;
+        }
+
+        .logo span {
+            color: #2563eb;
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: #334155;
+            font-size: 14px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .nav-menu a:hover {
+            color: #2563eb;
+        }
+
+        .menu-toggle {
+            display: none;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+
+        /* =========================
+           HERO
+        ========================= */
+
+        .hero {
+            min-height: 100vh;
+            max-width: 1150px;
+            margin: auto;
+            padding: 130px 25px 80px;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 50px;
+        }
+
+        .hero-content {
+            max-width: 650px;
+        }
+
+        .hello {
+            color: #2563eb;
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .hero h1 {
+            font-size: clamp(45px, 7vw, 75px);
+            line-height: 1.1;
+            color: #0f172a;
+        }
+
+        .hero h1 span {
+            color: #2563eb;
+        }
+
+        .hero h2 {
+            margin-top: 15px;
+            font-size: 24px;
+            color: #475569;
+        }
+
+        .hero-description {
+            margin-top: 20px;
+            color: #64748b;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 13px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s;
+            font-family: inherit;
+        }
+
+        .primary {
+            background: #2563eb;
+            color: white;
+        }
+
+        .primary:hover {
+            background: #1d4ed8;
+            transform: translateY(-2px);
+        }
+
+        .secondary {
+            border: 2px solid #2563eb;
+            color: #2563eb;
+            background: transparent;
+        }
+
+        .secondary:hover {
+            background: #2563eb;
+            color: white;
+        }
+
+
+        /* =========================
+           FOTO PROFIL
+        ========================= */
+
+        .hero-image {
+            width: 350px;
+            height: 350px;
+            position: relative;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .circle-bg {
+            width: 320px;
+            height: 320px;
+            position: absolute;
+            border-radius: 50%;
+            background: #dbeafe;
+        }
+
+        .hero-image img {
+            position: relative;
+            z-index: 2;
+
+            width: 270px;
+            height: 270px;
+
+            object-fit: cover;
+            object-position: center top;
+
+            border-radius: 50%;
+            border: 8px solid white;
+
+            box-shadow: 0 15px 40px rgba(37, 99, 235, 0.2);
+        }
+
+
+        /* =========================
+           SECTION
+        ========================= */
+
+        .section {
+            max-width: 1150px;
+            margin: auto;
+            padding: 100px 25px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 55px;
+        }
+
+        .section-title p {
+            color: #2563eb;
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .section-title h2 {
+            font-size: 35px;
+            color: #0f172a;
+        }
+
+
+        /* =========================
+           TENTANG
+        ========================= */
+
+        .about-container {
+            display: grid;
+            grid-template-columns: 350px 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-image img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .about-text h3 {
+            font-size: 30px;
+            margin-bottom: 20px;
+            color: #0f172a;
+        }
+
+        .about-text p {
+            margin-bottom: 15px;
+            color: #64748b;
+        }
+
+
+        /* =========================
+           DATA DIRI
+        ========================= */
+
+        .data-section {
+            max-width: 100%;
+            background: #eff6ff;
+        }
+
+        .data-grid {
+            max-width: 1100px;
+            margin: auto;
+
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .data-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .data-card span {
+            display: block;
+            font-size: 13px;
+            color: #64748b;
+            margin-bottom: 5px;
+        }
+
+        .data-card strong {
+            color: #0f172a;
+        }
+
+
+        /* =========================
+           PENDIDIKAN
+        ========================= */
+
+        .timeline {
+            max-width: 750px;
+            margin: auto;
+            position: relative;
+        }
+
+        .timeline::before {
+            content: "";
+            position: absolute;
+            left: 15px;
+            top: 0;
+            width: 2px;
+            height: 100%;
+            background: #bfdbfe;
+        }
+
+        .timeline-item {
+            position: relative;
+            padding-left: 55px;
+            margin-bottom: 40px;
+        }
+
+        .timeline-dot {
+            width: 30px;
+            height: 30px;
+
+            background: #2563eb;
+            border: 6px solid #dbeafe;
+
+            border-radius: 50%;
+
+            position: absolute;
+            left: 0;
+            top: 0;
+        }
+
+        .timeline-content {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+        }
+
+        .timeline-content span {
+            color: #2563eb;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .timeline-content h3 {
+            margin: 5px 0;
+        }
+
+
+        /* =========================
+           KEAHLIAN
+        ========================= */
+
+        .skills-section {
+            background: #f8fafc;
+        }
+
+        .skills-container {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .skill {
+            margin-bottom: 25px;
+        }
+
+        .skill-info {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .progress {
+            width: 100%;
+            height: 10px;
+            background: #e2e8f0;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .progress-bar {
+            height: 100%;
+            background: #2563eb;
+            border-radius: 10px;
+        }
+
+
+        /* =========================
+           KELEBIHAN
+        ========================= */
+
+        .advantages {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .advantage-card {
+            background: white;
+            padding: 30px 20px;
+            text-align: center;
+
+            border-radius: 15px;
+
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+
+            transition: 0.3s;
+        }
+
+        .advantage-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .icon {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        .advantage-card h3 {
+            margin-bottom: 10px;
+        }
+
+        .advantage-card p {
+            color: #64748b;
+            font-size: 14px;
+        }
+
+
+        /* =========================
+           PROJECT
+        ========================= */
+
+        .projects-section {
+            background: #eff6ff;
+            max-width: 100%;
+        }
+
+        .project-container {
+            max-width: 1100px;
+            margin: auto;
+
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .project-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .project-icon {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .project-content h3 {
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
+
+        .project-content p {
+            color: #64748b;
+            font-size: 14px;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 20px;
+        }
+
+        .tags span {
+            background: #dbeafe;
+            color: #1d4ed8;
+
+            padding: 5px 10px;
+            border-radius: 20px;
+
+            font-size: 11px;
+            font-weight: 600;
+        }
+
+
+        /* =========================
+           CAREER
+        ========================= */
+
+        .career {
+            background: #0f172a;
+            color: white;
+            padding: 90px 25px;
+            text-align: center;
+        }
+
+        .career-content {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .career-content > p:first-child {
+            color: #60a5fa;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .career h2 {
+            font-size: 38px;
+            margin: 15px 0;
+        }
+
+        .career h2 span {
+            color: #60a5fa;
+        }
+
+        .career-content > p:last-child {
+            color: #cbd5e1;
+        }
+
+
+        /* =========================
+           KONTAK
+        ========================= */
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+        }
+
+        .contact-info h3 {
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        .contact-info > p {
+            color: #64748b;
+            margin-bottom: 30px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            background: #dbeafe;
+            border-radius: 10px;
+
+            font-size: 22px;
+        }
+
+        .contact-item span {
+            display: block;
+            color: #64748b;
+            font-size: 13px;
+        }
+
+        .contact-item a,
+        .contact-item p {
+            color: #0f172a;
+            text-decoration: none;
+            margin: 0;
+            font-weight: 500;
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+
+            padding: 15px;
+
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+
+            outline: none;
+
+            font-family: inherit;
+            font-size: 14px;
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            border-color: #2563eb;
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+            background: #020617;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .footer-content h2 {
+            font-size: 25px;
+        }
+
+        .footer-content h2 span {
+            color: #2563eb;
+        }
+
+        .footer-content p {
+            color: #94a3b8;
+            margin-top: 5px;
+        }
+
+        .copyright {
+            margin-top: 20px !important;
+            font-size: 13px;
+        }
+
+
+        /* =========================
+           ANIMASI
+        ========================= */
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: 0.7s ease;
+        }
+
+        .fade-in.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+
+        /* =========================
+           RESPONSIVE TABLET
+        ========================= */
+
+        @media (max-width: 900px) {
+
+            .nav-menu {
+                position: absolute;
+                top: 70px;
+                left: 0;
+
+                width: 100%;
+
+                background: white;
+
+                display: none;
+                flex-direction: column;
+
+                padding: 20px;
+
+                text-align: center;
+
+                box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+            }
+
+            .nav-menu.active {
+                display: flex;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .about-container {
+                grid-template-columns: 1fr;
+            }
+
+            .about-image {
+                max-width: 350px;
+                margin: auto;
+            }
+
+            .data-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .advantages {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .project-container {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+
+        /* =========================
+           RESPONSIVE HP
+        ========================= */
+
+        @media (max-width: 600px) {
+
+            .hero {
+                padding-top: 110px;
+            }
+
+            .hero-image {
+                width: 280px;
+                height: 280px;
+            }
+
+            .circle-bg {
+                width: 250px;
+                height: 250px;
+            }
+
+            .hero-image img {
+                width: 215px;
+                height: 215px;
+            }
+
+            .hero h1 {
+                font-size: 42px;
+            }
+
+            .hero h2 {
+                font-size: 20px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                text-align: center;
+            }
+
+            .section {
+                padding: 70px 20px;
+            }
+
+            .section-title h2 {
+                font-size: 28px;
+            }
+
+            .data-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .advantages {
+                grid-template-columns: 1fr;
+            }
+
+            .career h2 {
+                font-size: 28px;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+                NVS<span>.</span>
+            </div>
+
+            <ul class="nav-menu">
+
+                <li>
+                    <a href="#beranda">Beranda</a>
+                </li>
+
+                <li>
+                    <a href="#tentang">Tentang</a>
+                </li>
+
+                <li>
+                    <a href="#pendidikan">Pendidikan</a>
+                </li>
+
+                <li>
+                    <a href="#keahlian">Keahlian</a>
+                </li>
+
+                <li>
+                    <a href="#pengalaman">Project</a>
+                </li>
+
+                <li>
+                    <a href="#kontak">Kontak</a>
+                </li>
+
+            </ul>
+
+            <div class="menu-toggle">
+                ☰
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- =========================
+         BERANDA
+    ========================== -->
+
+    <section id="beranda" class="hero">
+
+        <div class="hero-content">
+
+            <p class="hello">
+                Halo, saya
+            </p>
+
+            <h1>
+                NUR VITA <span>SARI</span>
+            </h1>
+
+            <h2>
+                Junior Cyber Security Staff
+            </h2>
+
+            <p class="hero-description">
+                Saya merupakan pelajar jurusan Rekayasa Perangkat Lunak
+                yang memiliki ketertarikan kuat pada bidang teknologi
+                informasi, khususnya keamanan siber.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#tentang" class="btn primary">
+                    Tentang Saya
+                </a>
+
+                <a href="#kontak" class="btn secondary">
+                    Hubungi Saya
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="hero-image">
+
+            <div class="circle-bg"></div>
+
+            <img
+                src="foto-profil.jpg"
+                alt="Foto Profil Nur Vita Sari"
+            >
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         TENTANG
+    ========================== -->
+
+    <section id="tentang" class="section fade-in">
+
+        <div class="section-title">
+
+            <p>
+                TENTANG SAYA
+            </p>
+
+            <h2>
+                Profil Singkat
+            </h2>
+
+        </div>
+
+
+        <div class="about-container">
+
+            <div class="about-image">
+
+                <img
+                    src="foto-profil.jpg"
+                    alt="Nur Vita Sari"
+                >
+
+            </div>
+
+
+            <div class="about-text">
+
+                <h3>
+                    Nur Vita Sari
+                </h3>
+
+                <p>
+                    Saya NUR VITA SARI, pelajar jurusan Rekayasa
+                    Perangkat Lunak yang memiliki ketertarikan pada
+                    bidang teknologi informasi, khususnya cybersecurity.
+                </p>
+
+                <p>
+                    Saya memiliki kemampuan dasar dalam pemrograman,
+                    sistem komputer, jaringan, serta kemampuan
+                    memecahkan masalah secara logis.
+                </p>
+
+                <p>
+                    Saya merupakan pribadi yang teliti, disiplin,
+                    bertanggung jawab, mudah beradaptasi, dan memiliki
+                    semangat untuk terus belajar.
+                </p>
+
+                <p>
+                    Saya ingin mengembangkan kemampuan profesional
+                    dan pengalaman di bidang keamanan siber serta
+                    berkontribusi dalam menjaga keamanan sistem
+                    dan data perusahaan.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         DATA DIRI
+    ========================== -->
+
+    <section class="section data-section fade-in">
+
+        <div class="section-title">
+
+            <p>
+                INFORMASI
+            </p>
+
+            <h2>
+                Data Diri
+            </h2>
+
+        </div>
+
+
+        <div class="data-grid">
+
+            <div class="data-card">
+
+                <span>
+                    Nama Lengkap
+                </span>
+
+                <strong>
+                    Nur Vita Sari
+                </strong>
+
+            </div>
+
+
+            <div class="data-card">
+
+                <span>
+                    Tanggal Lahir
+                </span>
+
+                <strong>
+                    10 Maret 2008
+                </strong>
+
+            </div>
+
+
+            <div class="data-card">
+
+                <span>
+                    Jenis Kelamin
+                </span>
+
+                <strong>
+                    Perempuan
+                </strong>
+
+            </div>
+
+
+            <div class="data-card">
+
+                <span>
+                    Status
+                </span>
+
+                <strong>
+                    Pelajar
+                </strong>
+
+            </div>
+
+
+            <div class="data-card">
+
+                <span>
+                    Kewarganegaraan
+                </span>
+
+                <strong>
+                    Indonesia
+                </strong>
+
+            </div>
+
+
+            <div class="data-card">
+
+                <span>
+                    Jurusan
+                </span>
+
+                <strong>
+                    Rekayasa Perangkat Lunak
+                </strong>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         PENDIDIKAN
+    ========================== -->
+
+    <section id="pendidikan" class="section fade-in">
+
+        <div class="section-title">
+
+            <p>
+                RIWAYAT
+            </p>
+
+            <h2>
+                Pendidikan
+            </h2>
+
+        </div>
+
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+
+                <div class="timeline-dot"></div>
+
+                <div class="timeline-content">
+
+                    <span>
+                        2024 - 2027
+                    </span>
+
+                    <h3>
+                        SMK
+                    </h3>
+
+                    <p>
+                        Jurusan Rekayasa Perangkat Lunak
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+                <div class="timeline-dot"></div>
+
+                <div class="timeline-content">
+
+                    <span>
+                        2021 - 2024
+                    </span>
+
+                    <h3>
+                        SMP
+                    </h3>
+
+                    <p>
+                        Pendidikan Sekolah Menengah Pertama
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+                <div class="timeline-dot"></div>
+
+                <div class="timeline-content">
+
+                    <span>
+                        2014 - 2021
+                    </span>
+
+                    <h3>
+                        SD
+                    </h3>
+
+                    <p>
+                        Pendidikan Sekolah Dasar
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+                <div class="timeline-dot"></div>
+
+                <div class="timeline-content">
+
+                    <span>
+                        2012
+                    </span>
+
+                    <h3>
+                        PAUD
+                    </h3>
+
+                    <p>
+                        Pendidikan Anak Usia Dini
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         KEAHLIAN
+    ========================== -->
+
+    <section id="keahlian" class="section skills-section fade-in">
+
+        <div class="section-title">
+
+            <p>
+                KEMAMPUAN
+            </p>
+
+            <h2>
+                Keahlian Saya
+            </h2>
+
+        </div>
+
+
+        <div class="skills-container">
+
+            <div class="skill">
+
+                <div class="skill-info">
+
+                    <span>
+                        HTML & CSS
+                    </span>
+
+                    <span>
+                        85%
+                    </span>
+
+                </div>
+
+                <div class="progress">
+
+                    <div
+                        class="progress-bar"
+                        style="width: 85%;">
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="skill">
+
+                <div class="skill-info">
+
+                    <span>
+                        JavaScript
+                    </span>
+
+                    <span>
+                        70%
+                    </span>
+
+                </div>
+
+                <div class="progress">
+
+                    <div
+                        class="progress-bar"
+                        style="width: 70%;">
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="skill">
+
+                <div class="skill-info">
+
+                    <span>
+                        Pemrograman
+                    </span>
+
+                    <span>
+                        75%
+                    </span>
+
+                </div>
+
+                <div class="progress">
+
+                    <div
+                        class="progress-bar"
+                        style="width: 75%;">
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="skill">
+
+                <div class="skill-info">
+
+                    <span>
+                        Sistem Komputer
+                    </span>
+
+                    <span>
+                        75%
+                    </span>
+
+                </div>
+
+                <div class="progress">
+
+                    <div
+                        class="progress-bar"
+                        style="width: 75%;">
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="skill">
+
+                <div class="skill-info">
+
+                    <span>
+                        Jaringan Dasar
+                    </span>
+
+                    <span>
+                        70%
+                    </span>
+
+                </div>
+
+                <div class="progress">
+
+                    <div
+                        class="progress-bar"
+                        style="width: 70%;">
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="skill">
+
+                <div class="skill-info">
+
+                    <span>
+                        Cybersecurity Dasar
+                    </span>
+
+                    <span>
+                        65%
+                    </span>
+
+                </div>
+
+                <div class="progress">
+
+                    <div
+                        class="progress-bar"
+                        style="width: 65%;">
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         KELEBIHAN
+    ========================== -->
+
+    <section class="section fade-in">
+
+        <div class="section-title">
+
+            <p>
+                KARAKTER
+            </p>
+
+            <h2>
+                Kelebihan Saya
+            </h2>
+
+        </div>
+
+
+        <div class="advantages">
+
+            <div class="advantage-card">
+
+                <div class="icon">
+                    🤝
+                </div>
+
+                <h3>
+                    Mudah Bergaul
+                </h3>
+
+                <p>
+                    Mampu berkomunikasi dan bekerja sama
+                    dengan orang lain.
+                </p>
+
+            </div>
+
+
+            <div class="advantage-card">
+
+                <div class="icon">
+                    👥
+                </div>
+
+                <h3>
+                    Teamwork
+                </h3>
+
+                <p>
+                    Mampu bekerja dengan baik dalam tim
+                    untuk menyelesaikan tugas.
+                </p>
+
+            </div>
+
+
+            <div class="advantage-card">
+
+                <div class="icon">
+                    🎯
+                </div>
+
+                <h3>
+                    Pantang Menyerah
+                </h3>
+
+                <p>
+                    Memiliki semangat untuk terus mencoba
+                    dan menyelesaikan masalah.
+                </p>
+
+            </div>
+
+
+            <div class="advantage-card">
+
+                <div class="icon">
+                    💡
+                </div>
+
+                <h3>
+                    Problem Solving
+                </h3>
+
+                <p>
+                    Mampu berpikir logis dalam mencari
+                    solusi dari sebuah masalah.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         PROJECT
+    ========================== -->
+
+    <section id="pengalaman" class="section projects-section fade-in">
+
+        <div class="section-title">
+
+            <p>
+                PORTOFOLIO
+            </p>
+
+            <h2>
+                Project & Pengalaman
+            </h2>
+
+        </div>
+
+
+        <div class="project-container">
+
+            <div class="project-card">
+
+                <div class="project-icon">
+                    🌐
+                </div>
+
+                <div class="project-content">
+
+                    <h3>
+                        Membuat Website
+                    </h3>
+
+                    <p>
+                        Membuat website sebagai bagian dari
+                        pembelajaran dan pengembangan kemampuan
+                        Rekayasa Perangkat Lunak.
+                    </p>
+
+                    <div class="tags">
+
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>Web Development</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <div class="project-icon">
+                    📱
+                </div>
+
+                <div class="project-content">
+
+                    <h3>
+                        Membuat Aplikasi
+                    </h3>
+
+                    <p>
+                        Membuat aplikasi web sederhana untuk
+                        meningkatkan kemampuan pemrograman
+                        dan pemecahan masalah.
+                    </p>
+
+                    <div class="tags">
+
+                        <span>Programming</span>
+                        <span>JavaScript</span>
+                        <span>Application</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <div class="project-icon">
+                    🔐
+                </div>
+
+                <div class="project-content">
+
+                    <h3>
+                        Cybersecurity
+                    </h3>
+
+                    <p>
+                        Mempelajari dasar-dasar keamanan sistem,
+                        jaringan komputer, dan keamanan informasi.
+                    </p>
+
+                    <div class="tags">
+
+                        <span>Cybersecurity</span>
+                        <span>Networking</span>
+                        <span>Security</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         TUJUAN KARIER
+    ========================== -->
+
+    <section class="career">
+
+        <div class="career-content">
+
+            <p>
+                CAREER GOAL
+            </p>
+
+            <h2>
+                Membangun Karier di Bidang
+                <span>Cybersecurity</span>
+            </h2>
+
+            <p>
+                Saya ingin terus mengembangkan kemampuan di bidang
+                keamanan siber, mempelajari teknologi baru, dan
+                mendapatkan pengalaman profesional sebagai
+                Junior Cyber Security Staff.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         KONTAK
+    ========================== -->
+
+    <section id="kontak" class="section contact-section fade-in">
+
+        <div class="section-title">
+
+            <p>
+                CONTACT
+            </p>
+
+            <h2>
+                Hubungi Saya
+            </h2>
+
+        </div>
+
+
+        <div class="contact-container">
+
+            <div class="contact-info">
+
+                <h3>
+                    Mari Terhubung
+                </h3>
+
+                <p>
+                    Jika ingin menghubungi saya untuk keperluan
+                    pekerjaan, kerja sama, maupun informasi lainnya,
+                    silakan gunakan kontak berikut.
+                </p>
+
+
+                <div class="contact-item">
+
+                    <div class="contact-icon">
+                        📧
+                    </div>
+
+                    <div>
+
+                        <span>
+                            Email
+                        </span>
+
+                        <a href="mailto:nurvitasari069@gmail.com">
+                            nurvitasari069@gmail.com
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <div class="contact-icon">
+                        📱
+                    </div>
+
+                    <div>
+
+                        <span>
+                            Telepon
+                        </span>
+
+                        <a href="tel:08387600706">
+                            0838-7600-0706
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <div class="contact-icon">
+                        📍
+                    </div>
+
+                    <div>
+
+                        <span>
+                            Lokasi
+                        </span>
+
+                        <p>
+                            Indonesia
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <form class="contact-form" id="contactForm">
+
+                <input
+                    type="text"
+                    id="nama"
+                    placeholder="Nama Anda"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Email Anda"
+                    required
+                >
+
+                <textarea
+                    id="pesan"
+                    rows="6"
+                    placeholder="Tulis pesan..."
+                    required
+                ></textarea>
+
+                <button
+                    type="submit"
+                    class="btn primary"
+                >
+                    Kirim Pesan
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <div class="footer-content">
+
+            <h2>
+                NUR VITA SARI<span>.</span>
+            </h2>
+
+            <p>
+                Junior Cyber Security Staff
+            </p>
+
+            <p class="copyright">
+                © 2026 Nur Vita Sari. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script>
+
+        // MENU MOBILE
+
+        const menuToggle =
+            document.querySelector(".menu-toggle");
+
+        const navMenu =
+            document.querySelector(".nav-menu");
+
+
+        menuToggle.addEventListener("click", function () {
+
+            navMenu.classList.toggle("active");
+
+        });
+
+
+        // Tutup menu setelah memilih menu
+
+        const navLinks =
+            document.querySelectorAll(".nav-menu a");
+
+
+        navLinks.forEach(function (link) {
+
+            link.addEventListener("click", function () {
+
+                navMenu.classList.remove("active");
+
+            });
+
+        });
+
+
+        // FORM KONTAK
+
+        const contactForm =
+            document.getElementById("contactForm");
+
+
+        contactForm.addEventListener("submit", function (event) {
+
+            event.preventDefault();
+
+
+            const nama =
+                document.getElementById("nama").value;
+
+            const email =
+                document.getElementById("email").value;
+
+            const pesan =
+                document.getElementById("pesan").value;
+
+
+            if (
+                nama === "" ||
+                email === "" ||
+                pesan === ""
+            ) {
+
+                alert("Silakan lengkapi semua data.");
+
+                return;
+
+            }
+
+
+            alert(
+                "Terima kasih " +
+                nama +
+                "! Pesan Anda berhasil dikirim."
+            );
+
+
+            contactForm.reset();
+
+        });
+
+
+        // ANIMASI SCROLL
+
+        const fadeElements =
+            document.querySelectorAll(".fade-in");
+
+
+        const observer =
+            new IntersectionObserver(
+                function (entries) {
+
+                    entries.forEach(function (entry) {
+
+                        if (entry.isIntersecting) {
+
+                            entry.target.classList.add("show");
+
+                        }
+
+                    });
+
+                },
+                {
+                    threshold: 0.15
+                }
+            );
+
+
+        fadeElements.forEach(function (element) {
+
+            observer.observe(element);
+
+        });
+
+    </script>
+
+</body>
+</html>
